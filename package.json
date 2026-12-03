@@ -107,7 +107,7 @@
     "@types/react": "~19.1.10",
     "@types/supertest": "^6.0.3",
     "@types/ws": "^8.18.1",
-    "@vitest/coverage-v8": "^3.2.4",
+    "@vitest/coverage-v8": "^4.1.11",
     "axe-core": "^4.10.3",
     "babel-plugin-react-compiler": "^19.0.0-beta-e993439-20250117",
     "drizzle-kit": "^0.31.11",
@@ -120,7 +120,8 @@
     "supertest": "^7.1.4",
     "tsx": "^4.21.0",
     "typescript": "~5.9.2",
-    "vitest": "^3.2.4"
+    "vite": "^7.3.0",
+    "vitest": "^4.1.11"
   },
   "private": true,
   "overrides": {
